@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Glow Button",
+    "author": "core",
+    "class": "btn-glow"
+  },
+  {
+    "name": "Outline Button",
+    "author": "core",
+    "class": "btn-outline"
+  }
+]
