@@ -6,7 +6,7 @@ A community-powered list of beautiful CSS buttons.
 - Fork
 - Add CSS
 - Update buttons.json
-- Open a PR
+- Open a PR [check guidelines](CONTRIBUTING.md)
 
 That’s it.
 
