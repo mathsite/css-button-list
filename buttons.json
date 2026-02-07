@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Glow Button",
+    "author": "core",
+    "class": "btn-glow"
+  },
+  {
+    "name": "Outline Button",
+    "author": "core",
+    "class": "btn-outline"
+  }
+  {
+  "name": "Magic Wand",
+  "author": "ajm19826",
+  "class": "btn-wand",
+  "label": "Cast Spell"
+}
+
+]
